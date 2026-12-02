@@ -1,0 +1,120 @@
+{"id": "T001", "tipo": "conceptual", "pregunta": "¿Qué problemas y consideraciones hay que tener en cuenta al implementar un disyuntor?"}
+{"id": "T002", "tipo": "conceptual", "pregunta": "¿Cuándo no se recomienda usar el patrón disyuntor?"}
+{"id": "T003", "tipo": "conceptual", "pregunta": "Define el estilo de arquitectura de microservicios."}
+{"id": "T004", "tipo": "conceptual", "pregunta": "¿Qué componentes forman una arquitectura de microservicios?"}
+{"id": "T005", "tipo": "conceptual", "pregunta": "¿Qué papel cumple la puerta de enlace de API en una arquitectura de microservicios?"}
+{"id": "T006", "tipo": "conceptual", "pregunta": "¿Qué antipatrones existen al construir microservicios?"}
+{"id": "T007", "tipo": "conceptual", "pregunta": "¿Qué buenas prácticas se recomiendan para diseñar microservicios?"}
+{"id": "T008", "tipo": "conceptual", "pregunta": "¿Qué es el estilo de arquitectura Web-Queue-Worker?"}
+{"id": "T009", "tipo": "conceptual", "pregunta": "¿Qué componentes tiene una aplicación Web-Queue-Worker?"}
+{"id": "T010", "tipo": "conceptual", "pregunta": "Explica el estilo de arquitectura de n niveles."}
+{"id": "T011", "tipo": "conceptual", "pregunta": "¿Qué buenas prácticas se recomiendan para una arquitectura de n niveles?"}
+{"id": "T012", "tipo": "conceptual", "pregunta": "¿En qué consiste el modelo de procesamiento de flujos de eventos?"}
+{"id": "T013", "tipo": "conceptual", "pregunta": "¿Qué significa coherencia final en un sistema distribuido?"}
+{"id": "T014", "tipo": "conceptual", "pregunta": "¿Qué es el patrón Gateway Routing?"}
+{"id": "T015", "tipo": "conceptual", "pregunta": "¿Qué es un objetivo de nivel de servicio (SLO)?"}
+{"id": "T016", "tipo": "conceptual", "pregunta": "¿Qué diferencia hay entre un SLA y un SLO?"}
+{"id": "T017", "tipo": "conceptual", "pregunta": "¿Qué son el RTO y el RPO como métricas de recuperación?"}
+{"id": "T018", "tipo": "conceptual", "pregunta": "¿En qué consiste el análisis del modo de error de una carga de trabajo?"}
+{"id": "T019", "tipo": "conceptual", "pregunta": "¿Qué es un diseño activo-pasivo para recuperación ante desastres?"}
+{"id": "T020", "tipo": "conceptual", "pregunta": "¿Qué consideraciones tiene combinar Event Sourcing con CQRS?"}
+{"id": "T021", "tipo": "conceptual", "pregunta": "¿Qué problemas de coherencia plantea el patrón Cache-Aside?"}
+{"id": "T022", "tipo": "conceptual", "pregunta": "¿Dónde se recomienda guardar los registros de decisión de arquitectura?"}
+{"id": "T023", "tipo": "conceptual", "pregunta": "¿Qué es el método de evaluación de arquitecturas ATAM?"}
+{"id": "T024", "tipo": "conceptual", "pregunta": "¿Qué es un árbol de utilidad en ATAM?"}
+{"id": "T025", "tipo": "conceptual", "pregunta": "¿Qué son los puntos de sensibilidad y los puntos de compromiso en ATAM?"}
+{"id": "T026", "tipo": "conceptual", "pregunta": "¿Qué pasos sigue una evaluación con ATAM?"}
+{"id": "T027", "tipo": "conceptual", "pregunta": "¿Qué modelo base usa ArquiBot y por qué se eligió?"}
+{"id": "T028", "tipo": "conceptual", "pregunta": "¿Qué base vectorial usa ArquiBot?"}
+{"id": "T029", "tipo": "conceptual", "pregunta": "¿Qué umbral de similitud aplica el RAG de ArquiBot?"}
+{"id": "T030", "tipo": "conceptual", "pregunta": "Explica la estrategia de estilos de arquitectura como restricciones."}
+{"id": "T031", "tipo": "conceptual", "pregunta": "¿Qué es el patrón MVC?"}
+{"id": "T032", "tipo": "conceptual", "pregunta": "¿Qué es la arquitectura hexagonal?"}
+{"id": "T033", "tipo": "conceptual", "pregunta": "¿Qué propone el modelo C4 para documentar arquitectura?"}
+{"id": "T034", "tipo": "conceptual", "pregunta": "¿Qué es el patrón Singleton?"}
+{"id": "T035", "tipo": "patron", "pregunta": "Mi servicio de pagos depende de un proveedor externo que a veces se cae varios minutos, ¿qué patrón uso para no seguir golpeándolo?"}
+{"id": "T036", "tipo": "patron", "pregunta": "Una llamada a la base de datos falla de vez en cuando por timeouts breves, ¿qué patrón aplico?"}
+{"id": "T037", "tipo": "patron", "pregunta": "Un cliente lento está consumiendo todos los hilos del servicio y afecta a los demás clientes, ¿qué patrón me recomiendas?"}
+{"id": "T038", "tipo": "patron", "pregunta": "Necesito coordinar una reserva de vuelo, hotel y pago en servicios distintos sin una transacción distribuida, ¿qué patrón uso?"}
+{"id": "T039", "tipo": "patron", "pregunta": "Debo integrar mi sistema nuevo con un ERP heredado cuyo modelo de datos es confuso, ¿qué patrón debo usar?"}
+{"id": "T040", "tipo": "patron", "pregunta": "Tengo varios servicios detrás de un único punto de entrada y quiero enrutar según la ruta de la URL, ¿qué patrón aplico?"}
+{"id": "T041", "tipo": "patron", "pregunta": "Una aplicación web debe generar reportes PDF pesados sin bloquear al usuario, ¿qué estilo de arquitectura me recomiendas?"}
+{"id": "T042", "tipo": "patron", "pregunta": "Necesito procesar millones de lecturas de sensores IoT casi en tiempo real, ¿qué estilo de arquitectura uso?"}
+{"id": "T043", "tipo": "patron", "pregunta": "Mi equipo es grande y quiere desplegar partes del sistema de forma independiente, ¿qué estilo me recomiendas?"}
+{"id": "T044", "tipo": "patron", "pregunta": "Necesito que el sistema siga disponible aunque falle una zona completa del centro de datos, ¿qué estrategia aplico?"}
+{"id": "T045", "tipo": "patron", "pregunta": "Quiero detectar qué dependencias pueden tumbar mi sistema antes de que fallen en producción, ¿qué práctica me recomiendas?"}
+{"id": "T046", "tipo": "patron", "pregunta": "Debo documentar por qué elegimos PostgreSQL en vez de MongoDB para que el equipo futuro lo entienda, ¿qué me recomiendas?"}
+{"id": "T047", "tipo": "patron", "pregunta": "Quiero evitar que un microservicio caído provoque fallos en cascada en toda la plataforma, ¿qué patrones combino?"}
+{"id": "T048", "tipo": "patron", "pregunta": "Mis consultas de reportes compiten con las escrituras transaccionales en la misma base de datos, ¿qué patrón me recomiendas?"}
+{"id": "T049", "tipo": "patron", "pregunta": "Necesito evaluar si mi arquitectura cumple los atributos de calidad antes de construirla, ¿qué método aplico?"}
+{"id": "T050", "tipo": "patron", "pregunta": "Debo separar la presentación, la lógica de negocio y los datos de una aplicación web tradicional, ¿qué estilo aplico?"}
+{"id": "T051", "tipo": "patron", "pregunta": "Quiero que el servicio de inventario siga respondiendo aunque el servicio de precios esté caído, ¿qué patrón me sirve?"}
+{"id": "T052", "tipo": "patron", "pregunta": "Un servicio externo limita las llamadas por minuto y a veces responde con error 429, ¿qué patrón aplico?"}
+{"id": "T053", "tipo": "patron", "pregunta": "Tengo un sistema con lógica de negocio sencilla y un equipo pequeño que apenas empieza, ¿qué estilo de arquitectura me conviene?"}
+{"id": "T054", "tipo": "patron", "pregunta": "Necesito que una operación larga de varios pasos se pueda revertir si falla a mitad de camino, ¿qué patrón debo considerar?"}
+{"id": "T055", "tipo": "patron", "pregunta": "Quiero reducir la carga de lecturas repetidas sobre un servicio lento de catálogo, ¿qué patrón me recomiendas?"}
+{"id": "T056", "tipo": "patron", "pregunta": "Mi plataforma tiene servicios en distintas versiones y quiero dirigir parte del tráfico a la versión nueva, ¿qué patrón aplico?"}
+{"id": "T057", "tipo": "patron", "pregunta": "Necesito aislar los recursos de los clientes premium para que no los afecten los clientes gratuitos, ¿qué patrón uso?"}
+{"id": "T058", "tipo": "patron", "pregunta": "Tengo que mantener en sincronía varias bases de datos de microservicios cuando cambia un cliente, ¿qué enfoque me recomiendas?"}
+{"id": "T059", "tipo": "patron", "pregunta": "Quiero que un fallo en el módulo de recomendaciones no afecte el proceso de compra, ¿qué patrón aplico?"}
+{"id": "T060", "tipo": "patron", "pregunta": "Estoy diseñando una tienda en línea y no sé si usar una arquitectura por capas o por eventos, ¿qué me recomiendas?"}
+{"id": "T061", "tipo": "compromiso", "pregunta": "¿Qué compromisos implica adoptar microservicios frente a un monolito?"}
+{"id": "T062", "tipo": "compromiso", "pregunta": "¿Qué tensiones existen entre la confiabilidad y la seguridad?"}
+{"id": "T063", "tipo": "compromiso", "pregunta": "¿Cómo afecta la confiabilidad a la excelencia operativa?"}
+{"id": "T064", "tipo": "compromiso", "pregunta": "¿Qué se sacrifica en rendimiento al aumentar la confiabilidad?"}
+{"id": "T065", "tipo": "compromiso", "pregunta": "¿Qué compromisos hay entre la eficiencia del rendimiento y los costos?"}
+{"id": "T066", "tipo": "compromiso", "pregunta": "¿Qué se pierde en rendimiento al reforzar la seguridad?"}
+{"id": "T067", "tipo": "compromiso", "pregunta": "¿Conviene usar una caché para mejorar el rendimiento aunque los datos puedan quedar desactualizados?"}
+{"id": "T068", "tipo": "compromiso", "pregunta": "¿Vale la pena la complejidad adicional de CQRS?"}
+{"id": "T069", "tipo": "compromiso", "pregunta": "¿Qué desventajas tiene la coherencia final en una arquitectura basada en eventos?"}
+{"id": "T070", "tipo": "compromiso", "pregunta": "¿Qué ventajas y desventajas tiene la orquestación frente a la coreografía?"}
+{"id": "T071", "tipo": "compromiso", "pregunta": "¿Qué costo tiene particionar recursos con el patrón Bulkhead?"}
+{"id": "T072", "tipo": "compromiso", "pregunta": "¿Qué se pierde al poner una puerta de enlace como único punto de entrada a los servicios?"}
+{"id": "T073", "tipo": "compromiso", "pregunta": "N niveles vs microservicios para una aplicación empresarial mediana, ¿qué conviene?"}
+{"id": "T074", "tipo": "compromiso", "pregunta": "Web-Queue-Worker vs microservicios: ¿qué se gana y qué se pierde?"}
+{"id": "T075", "tipo": "compromiso", "pregunta": "¿Qué impacto tiene agregar una cola entre dos servicios en la latencia y en la confiabilidad?"}
+{"id": "T076", "tipo": "compromiso", "pregunta": "¿Qué compromisos hay entre consistencia y disponibilidad al replicar datos?"}
+{"id": "T077", "tipo": "compromiso", "pregunta": "¿Qué riesgos hay si el umbral de apertura de un disyuntor es muy bajo o muy alto?"}
+{"id": "T078", "tipo": "compromiso", "pregunta": "¿Cuánto detalle conviene documentar en un ADR? ¿Qué se gana y qué se pierde?"}
+{"id": "T079", "tipo": "compromiso", "pregunta": "¿Qué compromisos implica usar servicios administrados o sin servidor frente a máquinas virtuales?"}
+{"id": "T080", "tipo": "compromiso", "pregunta": "¿Qué se gana y qué se pierde al usar una capa anticorrupción?"}
+{"id": "T081", "tipo": "compromiso", "pregunta": "¿Qué sacrifica ArquiBot al usar un modelo de 1.5B en lugar de uno de 3B?"}
+{"id": "T082", "tipo": "compromiso", "pregunta": "¿Qué compromisos tiene usar fragmentos grandes o pequeños en el RAG de ArquiBot?"}
+{"id": "T083", "tipo": "compromiso", "pregunta": "¿Por qué ArquiBot usa Chroma y no Qdrant? ¿Qué se sacrifica?"}
+{"id": "T084", "tipo": "compromiso", "pregunta": "¿Conviene que todos los microservicios compartan una misma base de datos?"}
+{"id": "T085", "tipo": "compromiso", "pregunta": "Comunicación síncrona vs asíncrona entre servicios: ¿qué compromisos hay?"}
+{"id": "T086", "tipo": "compromiso", "pregunta": "¿Qué impacto tiene en el costo monitorear la carga de trabajo con mucho detalle?"}
+{"id": "T087", "tipo": "calculo", "pregunta": "serie(99.9%, 99.95%)"}
+{"id": "T088", "tipo": "calculo", "pregunta": "paralelo(98%, 98%)"}
+{"id": "T089", "tipo": "calculo", "pregunta": "Calcula serie(lb=99.99%, app=paralelo(99%, 99%), cache=99.9%, bd=99.95%)"}
+{"id": "T090", "tipo": "calculo", "pregunta": "¿Qué disponibilidad tiene kden(3, 5, 98%)?"}
+{"id": "T091", "tipo": "calculo", "pregunta": "Dos servidores de 99.5% en paralelo, ¿cuál es la disponibilidad?"}
+{"id": "T092", "tipo": "calculo", "pregunta": "Cuatro réplicas de 95% en paralelo: ¿cuánto suben la disponibilidad?"}
+{"id": "T093", "tipo": "calculo", "pregunta": "Un frontend de 99.9% en serie con un backend de 99.5%, ¿cuál es la disponibilidad total?"}
+{"id": "T094", "tipo": "calculo", "pregunta": "serie(dns=99.99%, waf=99.95%, web=kden(2, 4, 99%), bd=paralelo(99.9%, 99.9%))"}
+{"id": "T095", "tipo": "calculo", "pregunta": "¿Qué SLA compuesto obtengo con 99.95% y 99.9% en serie?"}
+{"id": "T096", "tipo": "calculo", "pregunta": "kden(2, 2, 99.9%)"}
+{"id": "T097", "tipo": "calculo", "pregunta": "paralelo(region1=serie(99.9%, 99.95%), region2=serie(99.9%, 99.95%))"}
+{"id": "T098", "tipo": "calculo", "pregunta": "Disponibilidad de serie(0.999, 0.998, 0.9995)"}
+{"id": "T099", "tipo": "calculo", "pregunta": "Tengo 3 nodos de 99% en paralelo, ¿qué disponibilidad logro?"}
+{"id": "T100", "tipo": "calculo", "pregunta": "serie(auth=99.9%, pagos=99.5%, notificaciones=99%)"}
+{"id": "T101", "tipo": "calculo", "pregunta": "Calcula la caída anual de serie(99.99%, 99.99%, 99.99%, 99.99%)"}
+{"id": "T102", "tipo": "calculo", "pregunta": "¿Qué disponibilidad da paralelo(90%, 90%, 90%)?"}
+{"id": "T103", "tipo": "calculo", "pregunta": "serie(api=paralelo(99.5%, 99.5%), cola=99.9%, worker=kden(1, 2, 99%))"}
+{"id": "T104", "tipo": "calculo", "pregunta": "Un balanceador de 99.99% con dos servidores de 98% en paralelo detrás: serie(99.99%, paralelo(98%, 98%))"}
+{"id": "T105", "tipo": "calculo", "pregunta": "kden(4, 5, 99.9%)"}
+{"id": "T106", "tipo": "calculo", "pregunta": "¿Cuántos nueves tiene serie(99.95%, 99.95%)?"}
+{"id": "T107", "tipo": "calculo", "pregunta": "serie(100%, 99.9%)"}
+{"id": "T108", "tipo": "calculo", "pregunta": "paralelo(az1=99.9%, az2=99.9%, az3=99.9%)"}
+{"id": "T109", "tipo": "calculo", "pregunta": "Un sistema con cinco microservicios de 99.9% en serie, ¿qué disponibilidad tiene?"}
+{"id": "T110", "tipo": "calculo", "pregunta": "serie(gateway=99.95%, servicios=kden(3, 4, 99.5%))"}
+{"id": "T111", "tipo": "calculo", "pregunta": "¿Cuál es la disponibilidad de serie(99,9%, 99,95%, 99,5%)?"}
+{"id": "T112", "tipo": "calculo", "pregunta": "Disponibilidad de paralelo(serie(99%, 99%), serie(99%, 99%))"}
+{"id": "T113", "tipo": "directo", "pregunta": "Gracias por la ayuda"}
+{"id": "T114", "tipo": "directo", "pregunta": "Perfecto, ya entendí"}
+{"id": "T115", "tipo": "directo", "pregunta": "¿Cuál es la capital de Francia?"}
+{"id": "T116", "tipo": "directo", "pregunta": "Recomiéndame una película para el fin de semana"}
+{"id": "T117", "tipo": "directo", "pregunta": "¿Cómo preparo una torta de chocolate?"}
+{"id": "T118", "tipo": "directo", "pregunta": "¿Me ayudas con un ejercicio de cálculo integral?"}
+{"id": "T119", "tipo": "directo", "pregunta": "¿Quién ganó la Copa América?"}
+{"id": "T120", "tipo": "directo", "pregunta": "Dame un chiste"}

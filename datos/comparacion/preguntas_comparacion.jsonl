@@ -1,0 +1,10 @@
+{"id": "C01", "tipo": "conceptual", "pregunta": "¿Qué es el patrón Sidecar y qué problema resuelve?"}
+{"id": "C02", "tipo": "conceptual", "pregunta": "¿En qué consiste el patrón Event Sourcing?"}
+{"id": "C03", "tipo": "patron", "pregunta": "Tengo una app móvil y una web que necesitan datos distintos del mismo backend, ¿qué patrón me recomiendas?"}
+{"id": "C04", "tipo": "patron", "pregunta": "Necesito que varios servicios reaccionen cuando se registra un pedido, sin que el servicio de pedidos los conozca. ¿Qué patrón debo usar?"}
+{"id": "C05", "tipo": "patron", "pregunta": "Mi API recibe picos de solicitudes que saturan el servicio de procesamiento, ¿qué patrón me sirve?"}
+{"id": "C06", "tipo": "compromiso", "pregunta": "¿Qué se sacrifica al implementar una arquitectura activa-activa en varias regiones?"}
+{"id": "C07", "tipo": "compromiso", "pregunta": "¿Conviene configurar muchos reintentos inmediatos para mejorar la confiabilidad? ¿Qué impacto tiene?"}
+{"id": "C08", "tipo": "calculo", "pregunta": "Calcula la disponibilidad de serie(cdn=99.9%, api=paralelo(99%, 99%, 99%), bd=99.95%)"}
+{"id": "C09", "tipo": "calculo", "pregunta": "Un clúster de tres nodos necesita al menos dos activos: kden(2, 3, 99.5%). ¿Qué disponibilidad tiene?"}
+{"id": "C10", "tipo": "calculo", "pregunta": "Tres servicios en serie con 99.95%, 99.9% y 99.99%, ¿qué disponibilidad tiene el sistema?"}

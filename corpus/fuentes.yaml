@@ -1,0 +1,208 @@
+fuentes:
+  - id: ms-estilos-arquitectura
+    tipo: web
+    titulo: "Estilos de arquitectura"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/guide/architecture-styles/
+    licencia: "CC BY 4.0"
+  - id: ms-estilo-microservicios
+    tipo: web
+    titulo: "Estilo de arquitectura de microservicios"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/guide/architecture-styles/microservices
+    licencia: "CC BY 4.0"
+  - id: ms-estilo-eventos
+    tipo: web
+    titulo: "Estilo de arquitectura controlada por eventos"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/guide/architecture-styles/event-driven
+    licencia: "CC BY 4.0"
+  - id: ms-estilo-n-niveles
+    tipo: web
+    titulo: "Estilo de arquitectura de n niveles"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/guide/architecture-styles/n-tier
+    licencia: "CC BY 4.0"
+  - id: ms-estilo-web-cola-trabajo
+    tipo: web
+    titulo: "Estilo de arquitectura Web-Queue-Worker"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/guide/architecture-styles/web-queue-worker
+    licencia: "CC BY 4.0"
+
+  - id: ms-patron-disyuntor
+    tipo: web
+    titulo: "Patrón de disyuntor (Circuit Breaker)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/circuit-breaker
+    licencia: "CC BY 4.0"
+  - id: ms-patron-reintento
+    tipo: web
+    titulo: "Patrón Retry (reintento)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/retry
+    licencia: "CC BY 4.0"
+  - id: ms-patron-bulkhead
+    tipo: web
+    titulo: "Patrón Bulkhead (mamparo)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/bulkhead
+    licencia: "CC BY 4.0"
+  - id: ms-patron-cqrs
+    tipo: web
+    titulo: "Patrón CQRS (segregación de responsabilidades de comandos y consultas)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/cqrs
+    licencia: "CC BY 4.0"
+  - id: ms-patron-event-sourcing
+    tipo: web
+    titulo: "Patrón Event Sourcing"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/event-sourcing
+    licencia: "CC BY 4.0"
+  - id: ms-patron-saga
+    tipo: web
+    titulo: "Patrón Saga de transacciones distribuidas"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/saga
+    licencia: "CC BY 4.0"
+  - id: ms-patron-transaccion-compensatoria
+    tipo: web
+    titulo: "Patrón de transacción compensatoria"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/compensating-transaction
+    licencia: "CC BY 4.0"
+  - id: ms-patron-higuera-estranguladora
+    tipo: web
+    titulo: "Patrón de la higuera estranguladora (Strangler Fig)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/strangler-fig
+    licencia: "CC BY 4.0"
+  - id: ms-patron-capa-anticorrupcion
+    tipo: web
+    titulo: "Patrón de capa contra daños (Anti-corruption Layer)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/anti-corruption-layer
+    licencia: "CC BY 4.0"
+  - id: ms-patron-cache-aside
+    tipo: web
+    titulo: "Patrón Cache-Aside"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/cache-aside
+    licencia: "CC BY 4.0"
+  - id: ms-patron-publicador-suscriptor
+    tipo: web
+    titulo: "Patrón de publicador y suscriptor"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/publisher-subscriber
+    licencia: "CC BY 4.0"
+  - id: ms-patron-nivelacion-carga-cola
+    tipo: web
+    titulo: "Patrón Queue-based Load Leveling (nivelación de carga basada en colas)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/queue-based-load-leveling
+    licencia: "CC BY 4.0"
+  - id: ms-patron-sidecar
+    tipo: web
+    titulo: "Patrón Sidecar"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/sidecar
+    licencia: "CC BY 4.0"
+  - id: ms-patron-gateway-routing
+    tipo: web
+    titulo: "Patrón Gateway Routing"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/gateway-routing
+    licencia: "CC BY 4.0"
+  - id: ms-patron-bff
+    tipo: web
+    titulo: "Patrón Backend para Frontends (BFF)"
+    publicacion: "Azure Architecture Center, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/architecture/patterns/backends-for-frontends
+    licencia: "CC BY 4.0"
+
+  - id: ms-waf-objetivos-confiabilidad
+    tipo: web
+    titulo: "Estrategias de arquitectura para definir objetivos de fiabilidad"
+    publicacion: "Azure Well-Architected Framework, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/well-architected/reliability/metrics
+    licencia: "CC BY 4.0"
+  - id: ms-waf-redundancia
+    tipo: web
+    titulo: "Estrategias de arquitectura para diseñar redundancia"
+    publicacion: "Azure Well-Architected Framework, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/well-architected/reliability/redundancy
+    licencia: "CC BY 4.0"
+  - id: ms-waf-modos-de-falla
+    tipo: web
+    titulo: "Estrategias de arquitectura para realizar el análisis del modo de error"
+    publicacion: "Azure Well-Architected Framework, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/well-architected/reliability/failure-mode-analysis
+    licencia: "CC BY 4.0"
+  - id: ms-waf-compromisos-confiabilidad
+    tipo: web
+    titulo: "Compromisos de confiabilidad"
+    publicacion: "Azure Well-Architected Framework, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/well-architected/reliability/tradeoffs
+    licencia: "CC BY 4.0"
+  - id: ms-waf-compromisos-rendimiento
+    tipo: web
+    titulo: "Compromisos de la eficiencia del rendimiento"
+    publicacion: "Azure Well-Architected Framework, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/well-architected/performance-efficiency/tradeoffs
+    licencia: "CC BY 4.0"
+  - id: ms-waf-adr
+    tipo: web
+    titulo: "Mantenimiento de un registro de decisión de arquitectura (ADR)"
+    publicacion: "Azure Well-Architected Framework, Microsoft Learn"
+    url: https://learn.microsoft.com/es-es/azure/well-architected/architect-role/architecture-decision-record
+    licencia: "CC BY 4.0"
+
+  - id: sei-atam-2000
+    tipo: local
+    titulo: "ATAM: Method for Architecture Evaluation"
+    autores: "Kazman, R., Klein, M. y Clements, P."
+    anio: 2000
+    publicacion: "Technical Report CMU/SEI-2000-TR-004. Software Engineering Institute, Carnegie Mellon University"
+    url: https://www.sei.cmu.edu/library/atam-method-for-architecture-evaluation/
+    archivo: corpus/local/CMU-SEI-2000-TR-004.pdf
+    licencia: "© Carnegie Mellon University. Distribución sujeta a copyright: no se incluye en el repositorio."
+    procedimiento: "Abrir la URL, descargar el PDF del reporte y guardarlo como corpus/local/CMU-SEI-2000-TR-004.pdf. Luego: python -m scripts.indexar"
+  - id: kruchten-4mas1-1995
+    tipo: local
+    opcional: true
+    titulo: "Architectural Blueprints — The “4+1” View Model of Software Architecture"
+    autores: "Kruchten, P."
+    anio: 1995
+    publicacion: "IEEE Software, 12(6), 42-50. https://doi.org/10.1109/52.469759"
+    url: https://doi.org/10.1109/52.469759
+    archivo: corpus/local/kruchten-4mas1-1995.pdf
+    licencia: "© IEEE. No redistribuible."
+    procedimiento: "Descargar con el acceso de la biblioteca de la universidad (IEEE Xplore) y guardarlo como corpus/local/kruchten-4mas1-1995.pdf."
+  - id: iso-42010-2022
+    tipo: local
+    opcional: true
+    titulo: "ISO/IEC/IEEE 42010:2022 Software, systems and enterprise — Architecture description"
+    autores: "ISO/IEC/IEEE"
+    anio: 2022
+    publicacion: "Norma internacional"
+    url: https://www.iso.org/standard/74393.html
+    archivo: corpus/local/iso-42010-2022.pdf
+    licencia: "© ISO. Licencia de un solo usuario: no redistribuible."
+    procedimiento: "Si la universidad tiene acceso a normas ISO/IEEE, descargarla y guardarla como corpus/local/iso-42010-2022.pdf."
+
+  - id: adr-001-modelo-base
+    tipo: propio
+    titulo: "ADR-001 Selección del modelo base"
+    archivo: docs/adr/ADR-001-modelo-base.md
+    licencia: "Propia"
+  - id: adr-002-fragmentacion
+    tipo: propio
+    titulo: "ADR-002 Fragmentación e indexación del corpus"
+    archivo: docs/adr/ADR-002-fragmentacion-indexacion.md
+    licencia: "Propia"
+  - id: adr-003-logica-decision
+    tipo: propio
+    titulo: "ADR-003 Criterio de la lógica de decisión"
+    archivo: docs/adr/ADR-003-logica-decision.md
+    licencia: "Propia"

@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/chroma*/
+corpus/local/*
+!corpus/local/README.md
+modelos/*.gguf
+finetuning/arqui-lora/
+finetuning/arqui-gguf*/
+salidas/
+*.zip
+trazas/bot.log
